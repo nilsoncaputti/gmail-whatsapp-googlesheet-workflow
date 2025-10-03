@@ -1,0 +1,6 @@
+SKU,Product Name,Category,Retail Price,Currency,Unit,Lead Time (days),Notes (customer-facing),Supplier Name,Cost Price,Margin %,Internal Notes
+WD-001,Oak Dining Table 180cm,Furniture,899,EUR,each,14,"Solid oak, seats 6",NordicWood Ltd,520,42,Negotiate bulk orders
+WD-002,Oak Dining Chair,Furniture,149,EUR,each,7,Matches WD-001 table set,NordicWood Ltd,85,43,
+EL-101,LED Pendant Lamp 40cm,Lighting,189,EUR,each,5,"Dimmable, warm white",LuminaCo,95,50,
+EL-102,Floor Lamp Arc Black,Lighting,249,EUR,each,7,Adjustable arc arm,LuminaCo,130,48,Discontinued Q4?
+TX-301,Linen Cushion Cover 45cm,Textiles,39,EUR,each,3,Machine washable,NordicTextiles,18,54,
